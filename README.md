@@ -9,6 +9,7 @@ Kenar/köşe algılamadan HOG ile yaya tespitine, tek nesne takip algoritmaları
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+[![syntax check](https://github.com/sumeyyenuresin/DeepLearning/actions/workflows/syntax.yml/badge.svg)](https://github.com/sumeyyenuresin/DeepLearning/actions/workflows/syntax.yml)
 
 ## 📚 İçerik
 
